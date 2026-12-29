@@ -1,16 +1,16 @@
 /* Approved First Snow reading components. Text size follows reader settings. */
 :root {
-    --flashback-text: #7a838a;
+    --flashback-text: #788289;
     --memo-surface: rgba(232, 240, 244, .3);
     --notification-surface: #eef1f2;
     --chat-incoming: #ffffff;
     --chat-incoming-text: #202326;
     --chat-outgoing: #fee500;
-    --chat-unread: #8c6d00;
+    --chat-unread: #D8C300;
 }
 
 [data-theme="dark"] {
-    --flashback-text: #8d989f;
+    --flashback-text: #B2CBD7;
     --memo-surface: rgba(38, 52, 60, .3);
     --notification-surface: #232b30;
     --chat-incoming: #293137;

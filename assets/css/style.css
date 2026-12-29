@@ -3846,3 +3846,9 @@ a:hover {
 /* Planned chapters in the First Snow website shell. */
 .chapter-list-item--pending { cursor: default; }
 .chapter-list-item--pending:hover { transform: none; }
+
+/* Closed offscreen drawers must not cast a shadow onto the reading page. */
+.chapter-drawer:not(.is-open),
+.reader-sheet:not(.is-open) {
+    box-shadow: none;
+}
