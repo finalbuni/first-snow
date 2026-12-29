@@ -37,8 +37,8 @@
     flex-direction: column;
     gap: .38em;
     width: 100%;
-    max-width: 600px;
-    margin: 2.4em auto 2.4em 0;
+    max-width: 100%;
+    margin: 2.4em 0;
     font-family: var(--font-body);
     font-size: 1em;
     line-height: 1.45;
@@ -106,8 +106,8 @@
     flex-direction: column;
     gap: .5em;
     width: 100%;
-    max-width: 600px;
-    margin: 2.4em auto 2.4em 0;
+    max-width: 100%;
+    margin: 2.4em 0;
 }
 .notification-card {
     width: 100%;
@@ -156,8 +156,8 @@
 /* Text still being composed in the input field: [...]{message}. */
 .chapter-content .draft-message {
     width: 100%;
-    max-width: 600px;
-    margin: 2.4em auto 2.4em 0;
+    max-width: 100%;
+    margin: 2.4em 0;
     font-family: var(--font-body);
     font-size: 1em;
     line-height: 1.45;
@@ -189,4 +189,14 @@
 @media (max-width: 480px) {
     .message-row { max-width: 90%; }
     .chapter-content .sticky-note { padding: 1.2em; }
+}
+
+/* Give tablet-sized reading columns proportional side gutters.
+   The 760px limit keeps the established wide-screen layout. */
+@media (min-width: 600px) {
+    .chapter-body .chapter,
+    .chapter-body .chapter-navigation,
+    .chapter-body .footer-utility .footer-contact {
+        width: min(760px, 84vw);
+    }
 }

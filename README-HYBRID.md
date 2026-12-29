@@ -34,7 +34,7 @@ The builder creates `_chapters/` and `_sections/`. Commit the importer output an
 - `<memo>`: a note with the approved subtle blue-gray surface.
 - `✻ ✻ ✻`: a section boundary; a single `✻` appears in the full chapter.
 
-Components use `assets/css/novel-content.css`; text size follows the reader setting. Messages, draft fields, and notification stacks are capped at 600px and aligned to the left of the reading column on desktop. No timestamps are added.
+Components use `assets/css/novel-content.css`; text size follows the reader setting. Chats, draft fields, and notification stacks span the reading column. At viewport widths of 600px and above, the reading column uses 84% of the viewport, capped at 760px, to give tablets proportional side gutters. Phone gutters retain the existing layout. No timestamps are added.
 
 ## Check and preview
 
