@@ -1,0 +1,231 @@
+---
+layout: "chapter"
+chapter_number: 5
+title: "Quick Attack"
+korean_title: "속공"
+volume: "Volume 2"
+hybrid_short: true
+section_number: 2
+section_count: 3
+permalink: /sections/chapter-05/2/
+excerpt_separator: "<!-- section-excerpt-end -->"
+---
+<p data-source-unit="302">“Taking something good for you lately?”</p>
+<p data-source-unit="303">Assistant Manager Seo leaned around the partition to ask. The sudden question left Hyunwoo unsure what had prompted it.</p>
+<p data-source-unit="304">“Where did that come from?”</p>
+<p data-source-unit="305">“You look so much healthier. I hear young people get skin treatments these days, men and women alike. Is that what you’re doing?”</p>
+<p data-source-unit="306">“No. I’ve been going for a light run before work lately. Maybe it’s that?”</p>
+<p data-source-unit="307">“Wow. Enough energy to exercise before work. Youth really does make a difference. I’m jealous.”</p>
+<p data-source-unit="308">Seo was only thirty-three, though. Heading out together for dinner, Hyunwoo described his familiar struggles.</p>
+<p data-source-unit="309">“I barely manage to get up every morning either. And right now, I ache all over.”</p>
+<p data-source-unit="310">“Then what made you decide to exercise at the crack of dawn? It’s not even one of those New Year’s resolutions you abandon three days later. You’re not ill, are you? Did a doctor say you’d die if you didn’t exercise?”</p>
+<p data-source-unit="311">The joking concern made him laugh. Seo’s suspicion wasn’t unreasonable. Everyone knew you needed regular exercise, however busy you were. Hyunwoo had considered trying even half an hour a day to build the stamina he needed for studying. He’d simply never managed to act on it. If Heegeon hadn’t pushed him into it, he’d probably still have nothing to do with exercise.</p>
+<p data-source-unit="312">“I’m barely managing, and that’s with someone helping me.”</p>
+<p data-source-unit="313">“Who? Someone you’re dating?”</p>
+<p data-source-unit="314">“No.”</p>
+<p data-source-unit="315">“A friend?”</p>
+<p data-source-unit="316">“Hmm... Something like that.”</p>
+<p data-source-unit="317">“What, a personal trainer?”</p>
+<p data-source-unit="318">“No, not that.”</p>
+<p data-source-unit="319">“No? Then that’s one devoted friend. It’s hard enough keeping up your own workouts, never mind looking after someone else’s. You’d have to care quite a bit to do that. It’s not like anyone’s getting paid for it.”</p>
+<p data-source-unit="320">“He just said I could join him when he exercised. Didn’t even give me time to think.”</p>
+<p data-source-unit="321">“Live in the same neighborhood?”</p>
+<p data-source-unit="322">“No.”</p>
+<p data-source-unit="323">“But this friend comes over to your place every morning to run with you?”</p>
+<p data-source-unit="324">“Yes. He really loves exercise.”</p>
+<p data-source-unit="325">“Oh, come on. No one loves it enough to go all the way to someone else’s neighborhood. Who doesn’t struggle in the morning?”</p>
+<p data-source-unit="326">Seo shook their head firmly, as though that settled it. Was that true? Hyunwoo had never considered what had made Heegeon suggest running together. He’d just been swept along, grateful for the care Heegeon took of him every day.</p>
+<p data-source-unit="327">But talking to Seo made him feel he couldn’t take it so lightly. A question he’d vaguely carried around grew clearer. Why was Heegeon so good to him?</p>
+<p data-source-unit="328">“Did you get a nosebleed in front of this friend or something?”</p>
+<p data-source-unit="329">“Sorry?”</p>
+<p data-source-unit="330">“Maybe you looked like you had one foot in the grave. A decent person couldn’t just ignore that. That’s why my mother-in-law got me that herbal tonic. Said she couldn’t let her precious daughter become a widow.”</p>
+<p data-source-unit="331">Seo pulled their coat open and patted the packet of herbal medicine tucked in their shirt pocket. Married at exactly Hyunwoo’s current age, they seemed to get along warmly with the whole family. Even the things they mentioned in passing made it clear how much they cared for one another. It was probably a happiness Hyunwoo would never know.</p>
+<p data-source-unit="332">Before long, they were sitting across from each other at a restaurant opposite the bank. They each ordered the soup and rice they liked, and the food arrived in less than five minutes. The greatest advantage of a chain restaurant. When eating during work, efficiency mattered more than taste. Seo tipped his entire bowl of rice into the soup and asked a question.</p>
+<p data-source-unit="333">“Your exam’s coming up soon, right?”</p>
+<p data-source-unit="334">“Yes. The first round’s at the end of February.”</p>
+<p data-source-unit="335">“Think you’ll pass?”</p>
+<p data-source-unit="336">“I don’t know yet.”</p>
+<p data-source-unit="337">“What do you mean, you don’t know? If Do Hyunwoo can’t pass, no one else has a hope.”</p>
+<p data-source-unit="338">“I feel like I don’t have enough time to study.”</p>
+<p data-source-unit="339">“There’s never enough time even when all you do is study. Doing it while you work can’t be easy. It gets even harder once you have a family, so pass as soon as you can.”</p>
+<p data-source-unit="340">The advice wouldn’t apply to him, so Hyunwoo simply smiled and let it go.</p>
+<p data-source-unit="341">After the meal, he caught sight of himself in a mirror on the wall while paying. Had he really changed enough for someone else to notice? He saw his face every day; it didn’t feel different. He’d simply found it a little easier to wake up lately. Sitting at the counter for hours felt manageable, and at the study café, he no longer dozed off before finishing the day’s work. His head had always been too cluttered to concentrate fully on video lectures, but lately he absorbed them with ease. Yegeon had apparently kept exercising until his university entrance exam too. It really did seem to help.</p>
+<p data-source-unit="342">Just as he resolved to thank Heegeon properly sometime, his phone buzzed in his pocket.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="343" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">Have you had dinner?</div></div></div></div>
+<p data-source-unit="344">A message from Heegeon. The timing was so perfect it was almost as though he were watching from somewhere. His lips twitching upward, Hyunwoo replied.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row outgoing new-sender" data-source-unit="345" data-sender="" role="group" aria-label="Sent message"><div class="message-body"><div class="message-bubble">Yeah. You?</div></div></div><div class="message-row incoming new-sender" data-source-unit="346" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">I’m going to eat later.</div></div></div></div>
+<p data-source-unit="347">Having answered at once, Heegeon followed with another question.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="348" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">Working late again today?</div></div></div><div class="message-row outgoing new-sender" data-source-unit="349" data-sender="" role="group" aria-label="Sent message"><div class="message-body"><div class="message-bubble">Yeah. Probably another three hours.</div></div></div><div class="message-row incoming new-sender" data-source-unit="350" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">Then off to study again?</div></div></div><div class="message-row outgoing new-sender" data-source-unit="351" data-sender="" role="group" aria-label="Sent message"><div class="message-body"><div class="message-bubble">Yeah.</div></div></div></div>
+<p data-source-unit="352">While they waited at the crossing, Hyunwoo kept looking at his phone. Seo gave him a curious look and asked what he was doing. Hyunwoo said it was nothing and was about to pocket it when it buzzed again. A large sticker had appeared in the chat. The same character as before was turning pages with blazing eyes, while a little supporting character stood behind it, kneading its shoulders.</p>
+<p data-source-unit="353">As he watched the sticker, another line appeared.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="354" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">Call me if you get sleepy studying. I’ll wake you up.</div></div></div></div>
+<p data-source-unit="355">He offered himself up as support without hesitation. But running together was already enough of Heegeon’s time spent on Hyunwoo’s affairs. Not wanting him to wait for a call, Hyunwoo left no opening.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row outgoing new-sender" data-source-unit="356" data-sender="" role="group" aria-label="Sent message"><div class="message-body"><div class="message-bubble">Thanks for the offer. Have a good weekend. See you Monday.</div></div></div></div>
+<p data-source-unit="357">The message was read immediately, but no reply came. There was still nothing by the time Hyunwoo returned to the bank and finished brushing his teeth. Just as he was about to switch his phone from vibrate to silent and get back to work, a message arrived.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="358" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">I’ll be in touch.</div></div></div></div>
+<p data-source-unit="359">He’d expected the usual goodbye to close the conversation, so it surprised him. It wasn’t wise to assume a tone from text alone, but the reply felt somehow stubborn. He looked back through their messages for a moment, then dismissed the pointless thought and turned off the screen.</p>
+<p data-source-unit="360">And Heegeon did keep messaging. Mostly ordinary questions: had he eaten, had he left work, what was he doing? Hyunwoo couldn’t tell whether he was surprisingly interested in other people, or simply being friendly because he thought they’d grown close. He’d said he’d been given something like a break. Perhaps he was bored.</p>
+<p data-source-unit="361">Normally, Hyunwoo’s phone was left on silent most of the time. Work kept him too busy to look, and afterward he went to study, so he buried it deep in his bag. The only occasional messages were unwelcome news from his mother or chatter from his old friends. He checked them all at once after getting home, before bed.</p>
+<p data-source-unit="362">Somewhere along the way, though, he’d started checking his phone whenever he could. Because every time, there was another message from Heegeon. He kept asking questions as though it didn’t matter how late Hyunwoo read them, or whether he answered straight away. When their timing happened to match, the conversation could go on quite a while. Even though they’d be seeing each other in the morning anyway.</p>
+<p data-source-unit="363">Weekends were no different. Normally he’d have slept late, but his eyes opened before seven. He used to drink some water and go to the bathroom first thing. Now, he reached for his phone.</p>
+<p data-source-unit="364">There was no weekend alarm to go off, but his body moved on its own.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="365" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">Good morning.</div></div></div></div>
+<p data-source-unit="366">As expected, Heegeon had messaged. He’d told Hyunwoo to take a break from exercise on weekends, but apparently he himself had gone up a mountain at dawn. He’d sent a picture with a large dog, perhaps one he’d met on the hike. Even with the dog’s tongue enthusiastically licking his cheek, Heegeon wore his usual unsmiling expression as he held up a V sign.</p>
+<p data-source-unit="367">Good morning. Have you already been hiking?</p>
+<p data-source-unit="368">“Cute.”</p>
+<p data-source-unit="369">He chuckled softly and tapped at the keyboard.</p>
+<div class="draft-message" data-source-unit="370" role="group" aria-label="Unsent draft message"><div class="draft-message-label" data-source-metadata="true">Draft</div><div class="draft-message-field"><span>Good morning. Have you already been hiking?</span><span class="draft-message-caret" aria-hidden="true"></span></div></div>
+<p data-source-unit="371">He’d finished the message and was just about to send it when the screen changed and the phone began vibrating. Heegeon was calling.</p>
+<p data-source-unit="372">“Hello?”</p>
+<p data-source-unit="373">—Hyung, are you up?</p>
+<p data-source-unit="374">“Yeah. I was just about to reply. Have you already been up the mountain and back?”</p>
+<p data-source-unit="375">He slowly sat up. Though no one could see him, he kept smoothing his unruly hair with his hand. He quietly cleared the sleep from his voice too.</p>
+<p data-source-unit="376">—It’s nothing big, just a hill near home. My parents go walking there every weekend, so I came along.</p>
+<p data-source-unit="377">“That’s impressive. Exercising even on weekends.”</p>
+<p data-source-unit="378">—It’s no different from you. You go to work at the same time every day, work until late, then study too. Swap work for training and it’s much the same.</p>
+<p data-source-unit="379">“Is it?” Hyunwoo got out of bed and went straight to the kitchen for a bottle of water. Getting the cap off with one hand wasn’t easy.</p>
+<p data-source-unit="380">—Do you like hiking, hyung?</p>
+<p data-source-unit="381">“Do I look like I would?”</p>
+<p data-source-unit="382">—No.</p>
+<p data-source-unit="383">The definite answer made him laugh. He finally opened the bottle and drank deeply. Heegeon fell silent for a moment as though thinking, then asked another question.</p>
+<p data-source-unit="384">—What are you doing today?</p>
+<p data-source-unit="385">“Today?” He wiped his wet lips with the back of his hand. As far as he remembered, he had no plans. Probably housework, then more studying, like every weekend.</p>
+<p data-source-unit="386">“I don’t know. Nothing much.”</p>
+<p data-source-unit="387">—Then could you help me with something?</p>
+<p data-source-unit="388">“Help you? With what?”</p>
+<p data-source-unit="389">—It’s my mother’s birthday soon. I’m going to buy her a present.</p>
+<p data-source-unit="390">“Oh.”</p>
+<p data-source-unit="391">—Yegeon hyung used to take care of all that. But, as you know, he’s married now, so I think he and his wife will get her something together. I’ve only ever put money toward it. I’ve never had to think what to give her myself, and I don’t know where to look or what to look for.</p>
+<p data-source-unit="392">Heegeon sounded at a loss. Since he was asking, Hyunwoo wanted to help if he could. But on family birthdays, Hyunwoo usually gave spending money rather than presents. He was equally at a loss.</p>
+<p data-source-unit="393">“But I’ve never bought a present for my mother either.”</p>
+<p data-source-unit="394">—Still, won’t we come up with something better thinking together than I would on my own?</p>
+<p data-source-unit="395">Put like that, he had no reason to refuse.</p>
+<p data-source-unit="396">“All right, then. Where shall we meet?”</p>
+<p data-source-unit="397">—I’ll come to you.</p>
+<p data-source-unit="398">“Why come all this way? We can meet at any department store near your place.”</p>
+<p data-source-unit="399">—See you in an hour.</p>
+<p data-source-unit="400">Despite Hyunwoo’s protests, Heegeon announced the time and hung up. Somehow, whenever he pushed, Hyunwoo was powerless to resist.</p>
+<p data-source-unit="401">He checked the clock. Washing up and doing the laundry before going out would be a squeeze. He hurried into the bathroom.</p>
+<p data-source-unit="402">After rushing through his preparations, he checked his phone. A message had arrived from Heegeon a little earlier.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="403" data-sender="Han Heegeon" role="group" aria-label="Received from Han Heegeon"><div class="message-body"><div class="message-sender" data-source-metadata="true">Han Heegeon</div><div class="message-bubble">I’m outside. Take your time.</div></div></div></div>
+<p data-source-unit="404">There were still about ten minutes until their agreed time. Even so, Hyunwoo felt rushed. He pulled on his shoes and left at once.</p>
+<p data-source-unit="405">As he came down the stairs, Heegeon turned from where he’d been standing with his back to the entrance. Their eyes met through the door, and he raised a hand. Somewhere along the way, he’d started greeting Hyunwoo with that simple gesture instead of a bow. He seemed much more at ease with him now.</p>
+<p data-source-unit="406">“You should’ve called when you got here. What if I hadn’t seen your message?”</p>
+<p data-source-unit="407">“You were about to come out anyway.”</p>
+<p data-source-unit="408">Heegeon’s gaze, fixed on his face, quickly slid down to his feet and back up. It was far too open to ignore.</p>
+<p data-source-unit="409">“Why are you looking at me like that?”</p>
+<p data-source-unit="410">“Just thought you looked a bit different.”</p>
+<p data-source-unit="411">Hyunwoo looked down at himself. With nothing much to wear, he’d put on a sweatshirt, jeans, and a winter bomber jacket. His freshly washed and dried hair was naturally tousled, with no styling at all.</p>
+<p data-source-unit="412">“Do I look strange?”</p>
+<p data-source-unit="413">“No. You look good.”</p>
+<p data-source-unit="414">Heegeon suddenly took a deep breath. “Smell good too.” He kept saying these disarming things out of the blue, his face expressionless. His voice was so dry and casual that Hyunwoo couldn’t tell whether they were compliments. It also kept them from feeling overwhelming.</p>
+<p data-source-unit="415">“Let’s take the car.”</p>
+<p data-source-unit="416">“Okay.”</p>
+<p data-source-unit="417">They went down to the parking area and got in. Heegeon pushed the passenger seat as far back as it would go.</p>
+<p data-source-unit="418">“Car’s a bit small, isn’t it?”</p>
+<p data-source-unit="419">“Most cars are, for me. Don’t worry about it.”</p>
+<p data-source-unit="420">“I thought being tall would be nice, but I suppose it can be inconvenient too.”</p>
+<p data-source-unit="421">“I wanted to be taller, inconveniences and all. I have to live with them.”</p>
+<p data-source-unit="422">Hyunwoo watched him. Meeting his gaze, Heegeon raised his eyebrows.</p>
+<p data-source-unit="423">“What is it?”</p>
+<p data-source-unit="424">“You’re more of an optimist than you seem.”</p>
+<p data-source-unit="425">“I’m an optimist. I don’t hide it.”</p>
+<p data-source-unit="426">And he could say that with such a flat expression? It wasn’t even a funny situation, but Hyunwoo laughed anyway. Again, Heegeon asked, “What?” Hyunwoo shook his head, saying it was nothing. Then, slowly pulling out of the parking area, he changed the subject.</p>
+<p data-source-unit="427">“Isn’t your winter break coming up?”</p>
+<p data-source-unit="428">“Yes.”</p>
+<p data-source-unit="429">“Hmm... Though I suppose that doesn’t matter much with your training?”</p>
+<p data-source-unit="430">“Not really. You’re bound to be less active in winter, so we have to keep building strength and stamina. We keep training hard so we don’t lose our feel for the ball. And there are practice matches and training camps to keep us match-ready.”</p>
+<p data-source-unit="431">“Training camp? Where are you going?”</p>
+<p data-source-unit="432">“I think it’s Namhae this time.”</p>
+<p data-source-unit="433">His lips twitched with apparent displeasure. It was the first time Hyunwoo had seen him react like that, and it puzzled him.</p>
+<p data-source-unit="434">“Why? Don’t like Namhae? Training camps are usually somewhere by the sea anyway.”</p>
+<p data-source-unit="435">“Until last year, we went to Goseong in Gangwon-do, which was better. Namhae’s too far.”</p>
+<p data-source-unit="436">Weren’t Goseong and Namhae both far away? Did he mean there was less to do nearby after training? Hyunwoo tilted his head. Heegeon murmured as though to himself.</p>
+<p data-source-unit="437">“Well, just have to keep at it until then.”</p>
+<p data-source-unit="438">With no subject to the sentence, Hyunwoo couldn’t tell exactly what he meant, but let it pass. More than that, Heegeon’s displeasure at having to train far away made him seem just like any young man his age. Hyunwoo couldn’t help smiling.</p>
+<p data-source-unit="439">“So, have you thought what to get your mother?”</p>
+<p data-source-unit="440">“Hmm... Cosmetics?”</p>
+<p data-source-unit="441">“Do you know what she uses?”</p>
+<p data-source-unit="442">“Can’t we just ask them to recommend whatever sells best?”</p>
+<p data-source-unit="443">“I don’t know much either, but everyone’s skin is different. I hear people have preferences about ingredients and scents too.”</p>
+<p data-source-unit="444">“If she doesn’t like it, couldn’t she exchange it for something she’d use?”</p>
+<p data-source-unit="445">“Then it’d be a gift that made extra work for her.”</p>
+<p data-source-unit="446">“Hmm... What about a scarf? It’s only going to get colder.”</p>
+<p data-source-unit="447">“Does she wear scarves much?”</p>
+<p data-source-unit="448">“No. She hates feeling constricted around her neck. I don’t think she even wears turtlenecks.”</p>
+<p data-source-unit="449">“Then she probably wouldn’t use one even if you bought it.”</p>
+<p data-source-unit="450">“This is hard.”</p>
+<p data-source-unit="451">Heegeon kept tilting his head. Hyunwoo was shooting down every suggestion, but he had no bright ideas himself. What sort of present would mothers like?</p>
+<p data-source-unit="452">Thinking it over, he remembered buying a bunch of yellow freesias in an underground shopping arcade when he was at university. It wasn’t something he normally did, but the flowers had smelled so lovely that day. He’d taken them home to his mother. Delighted, she’d kept them in a glass for days and days, until they were completely wilted.</p>
+<p data-source-unit="453">Remembering how happy that little gift had made her, he tentatively offered a suggestion.</p>
+<p data-source-unit="454">“What about flowers...?”</p>
+<p data-source-unit="455">“My brother bought her some once. She didn’t like them. Said he should buy that sort of thing for someone he was dating. You can’t eat them, and they die so quickly. A waste of money.”</p>
+<p data-source-unit="456">“Oh... Your mother’s healthy, isn’t she?”</p>
+<p data-source-unit="457">“Yes. Her bone density can hold its own against mine. She’s always been healthy, and she and my father take everything that’s supposed to be good for them.”</p>
+<p data-source-unit="458">Then health foods didn’t seem a meaningful gift either. If they didn’t suit her constitution, they’d be worse than no gift at all.</p>
+<p data-source-unit="459">While they were debating it, they reached the department store. The weekend traffic meant they barely found a space in a distant corner. At the elevators, Hyunwoo was wondering which floor to head for when Heegeon looked at the restaurant directory on the wall and asked a question.</p>
+<p data-source-unit="460">“I’m hungry. Shall we eat first? My treat.”</p>
+<p data-source-unit="461">“Oh, I’ll pay. What do you want?”</p>
+<p data-source-unit="462">“No. You came out because I asked, so I’m paying.”</p>
+<p data-source-unit="463">“You paid last time too.”</p>
+<p data-source-unit="464">“That was just to say thanks. This time, I’m treating you.”</p>
+<p data-source-unit="465">After that odd display of stubbornness, Heegeon asked, “Is Mexican food all right?” Hyunwoo nodded and stepped into the elevator that had just arrived. At lunchtime on a weekend, it stopped at every floor. People kept crowding in, along with strollers, and the space shrank. Moving to the side, Hyunwoo pulled Heegeon by the arm from where he’d been awkwardly standing in the middle.</p>
+<p data-source-unit="466">“Come over here.”</p>
+<p data-source-unit="467">Heegeon turned and followed his lead, leaving them suddenly face to face. As the elevator filled, their bodies pressed close together. All the while, Heegeon stared down at Hyunwoo’s face. He didn’t seem to have anything to say. Hyunwoo glanced up, felt needlessly self-conscious, and gave a faint smile as his eyes wandered.</p>
+<p data-source-unit="468">At last, they reached the restaurant floor. People poured out, and Hyunwoo could finally breathe. Only then did he realize he’d been holding his breath. Heegeon neither stepped back nor looked away until the elevator was almost empty. Then he turned. “Let’s go.” When Hyunwoo didn’t follow quickly enough, he came back and caught his wrist. As before, the hand slipped away before Hyunwoo could say anything.</p>
+<p data-source-unit="469">They sat across from each other with a view into the department store and ordered a suitable set meal. Over the food, they discussed which shops to try. Sneakers, clothes, accessories, a massager—they considered all sorts of things, but nothing felt right.</p>
+<p data-source-unit="470">As their deliberations deepened, Hyunwoo noticed a mother and daughter choosing hair clips at a small stand opposite the restaurant. The mother looked barely past forty, the girl about ten. When the mother bent down a little, the child tried the clips she’d chosen against her mother’s hair one by one. Then she picked out two and held them up for her mother again.</p>
+<p data-source-unit="471">Once her mother made the final choice, the girl took a neatly folded ten-thousand-won note from her bag. Apparently it wasn’t quite enough, because a card passed discreetly between the mother and the salesperson without the child noticing.</p>
+<p data-source-unit="472">Watching them brought an involuntary smile. Following Hyunwoo’s gaze, Heegeon abruptly turned his head.</p>
+<p data-source-unit="473">“What are you looking at?”</p>
+<p data-source-unit="474">“You know, why not bring your mother out and choose her present together?”</p>
+<p data-source-unit="475">“With my mother? She’ll say it’s a bother.”</p>
+<p data-source-unit="476">“Still, ask her. She might say she doesn’t need anything, or tell you not to waste your money...”</p>
+<p data-source-unit="477">“My mother wouldn’t say that.”</p>
+<p data-source-unit="478">Heegeon’s reply was definite. Somehow Hyunwoo felt he knew which parent he took after.</p>
+<p data-source-unit="479">“Then that’s good. I don’t think the two of us are going to find an answer, however long we think about it. Why not just ask her what she needs and take her shopping? A rare date with her son—wouldn’t she like that? My mother gets excited just going to the local supermarket with me. You’re going away to training camp soon, aren’t you? You’ll be apart for a while. Wouldn’t that be on her mind?”</p>
+<p data-source-unit="480">“She doesn’t really worry about that sort of thing... But I’ll ask.”</p>
+<p data-source-unit="481">Heegeon wrote a message then and there. Hyunwoo hadn’t expected much, since the restaurant would be busy at this hour, but a reply came surprisingly quickly.</p>
+<p data-source-unit="482">“Oh...”</p>
+<p data-source-unit="483">“What did she say?”</p>
+<p data-source-unit="484">Instead of answering, Heegeon showed him the phone. Two messages, apparently from his mother, sat one above the other.</p>
+<div class="chat-log" role="group" aria-label="Text messages"><div class="message-row incoming new-sender" data-source-unit="485" data-sender="Mother" role="group" aria-label="Received from Mother"><div class="message-body"><div class="message-sender" data-source-metadata="true">Mother</div><div class="message-bubble">Birthdays come around every year. No need for all this fuss.</div></div></div><div class="message-row incoming continuation" data-source-unit="486" data-sender="Mother" role="group" aria-label="Received from Mother"><div class="message-body"><div class="message-bubble">So, when are we going?</div></div></div></div>
+<p data-source-unit="487">Her response sounded scolding but secretly eager, and somehow it was endearing. Smiling, Hyunwoo handed the phone back.</p>
+<p data-source-unit="488">“Go on, answer her.”</p>
+<p data-source-unit="489">“Okay.”</p>
+<p data-source-unit="490">Heegeon tapped at the keyboard, looking surprised. Apparently he hadn’t expected that response from his mother.</p>
+<p data-source-unit="491">After a few exchanges, he put down the phone and asked with evident curiosity.</p>
+<p data-source-unit="492">“You must get along well with your mother, hyung.”</p>
+<p data-source-unit="493">“No. I’m no different from most sons. Too busy with my own life to keep in touch properly.”</p>
+<p data-source-unit="494">“Then how do you know so much?”</p>
+<p data-source-unit="495">“It’s just... something I wanted to do. Once I had a little breathing room, I wanted to go and look at the flowers she likes with her. Treat her to good food. Take her shopping for clothes and shoes.”</p>
+<p data-source-unit="496">“If you want to, why not do it?”</p>
+<p data-source-unit="497">“It’s not as easy as wanting it.”</p>
+<p data-source-unit="498">“‘Later,’ ‘next time’... That’s what you tell yourself, right?”</p>
+<p data-source-unit="499">Heegeon had hit a nerve. Hyunwoo earned money, and had more free time on weekends than weekdays. Even if he didn’t suddenly take his mother to a department store, he could always go home and share a meal with her.</p>
+<p data-source-unit="500">But he had no room for it in his mind. The exam was almost upon him. He kept earning, but it still wasn’t enough to solve his family’s problems right now. And if he saw his mother, he was bound to hear her complaints. Perhaps once the exam, or whatever it was, was over and he had a little more to spare, he’d feel able to try.</p>
+<p data-source-unit="501">“Those chances don’t come as often as you think. That “later” or “next time” you keep vaguely putting things off until might never come.”</p>
+<p data-source-unit="502">Heegeon spoke with real certainty. He had a point, but Hyunwoo had little choice if he was to keep from burning out before achieving anything.</p>
+<p data-source-unit="503">“I’ll have to hurry, then. As much as I can.”</p>
+<p data-source-unit="504">He answered with a smile, then said, “Let’s go, if you’re finished.” Without replying, Heegeon took the bill and headed for the counter. There was something sulky about his profile, as though he hadn’t liked the conversation. By the time they left the restaurant, his face was back to normal, as if nothing had happened.</p>
+<p data-source-unit="505">“All this way, and nothing to show for it.”</p>
+<p data-source-unit="506">“What do you mean, nothing? I think she’ll get a present that suits her better this way. I’d never have thought of it without you.”</p>
+<p data-source-unit="507">“Glad I could help. I’m going to stop by the bookstore while I’m here. You can go ahead if you’re busy.”</p>
+<p data-source-unit="508">“No. I’ll come with you.”</p>
+<p data-source-unit="509">Hyunwoo had thought he might not be interested in books, but Heegeon readily offered to join him. Once they reached the bookstore, though, he simply trailed after Hyunwoo. People inside glanced at them as they passed. His height had drawn attention outdoors too, but indoors it stood out even more. Heegeon himself seemed used to being looked at and entirely unbothered.</p>
+<p data-source-unit="510">Hyunwoo stopped at the new-release display. He picked up the first book to catch his eye and read a few pages. Peering at it too, Heegeon asked a question.</p>
+<p data-source-unit="511">“Do you like reading?”</p>
+<p data-source-unit="512">“Yeah. But since I started working, I haven’t had much time.”</p>
+<p data-source-unit="513">Heegeon nodded, then looked around aimlessly. He just stood there until Hyunwoo had skimmed through the book. Apparently his guess about Heegeon’s lack of interest hadn’t been mere prejudice.</p>
+<p data-source-unit="514">“There are sports magazines and comics at the far end. Or you could look at the stationery and things...”</p>
+<p data-source-unit="515">“I’ll just read this.”</p>
+<p data-source-unit="516">As though telling him not to worry, Heegeon picked up a book in front of him. It was a mystery novel by a foreign author. After watching him turn the pages, Hyunwoo took a different book. It was a collection of essays by someone whose job was sorting the belongings of the dead, a specialist cleaner. The first page caught his interest so completely that he couldn’t stop reading.</p>
+<p data-source-unit="517">“I’m buying this.”</p>
+<p data-source-unit="518">“Shall I get it for you?”</p>
+<p data-source-unit="519">The moment he decided, Heegeon asked as though he’d been waiting. Hyunwoo looked up in surprise to find him watching. Had he been curious what book had absorbed Hyunwoo so completely? The sudden offer to buy it made him laugh in disbelief.</p>
+<p data-source-unit="520">“Why would you?”</p>
+<p data-source-unit="521">Gathering the book he intended to buy, he glanced at Heegeon’s hands. They still held the same mystery novel.</p>
+<p data-source-unit="522">“If you like that one, I’ll buy it for you. You did get lunch.”</p>
+<p data-source-unit="523">“I’m fine.”</p>
+<p data-source-unit="524">Heegeon put down the book he’d been reading all this time without a trace of reluctance. Quite a while had passed, but somehow he didn’t seem to have moved from the same page.</p>
+<p data-source-unit="525">Perhaps Hyunwoo was imagining it. No, he must be.</p>

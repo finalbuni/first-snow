@@ -5,3 +5,7 @@ Icon?
 _site/
 .jekyll-cache/
 .jekyll-metadata
+__pycache__/
+*.py[cod]
+/_private/
+First-Snow-Full-*.md

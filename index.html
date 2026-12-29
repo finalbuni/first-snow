@@ -84,11 +84,11 @@
                 {% if first_chapter %}
                     <div class="reading-cta" data-reading-cta>
                         <div class="reading-cta-copy">
-                            <p class="reading-cta-kicker" data-reading-cta-kicker>Start the story</p>
+                            <p class="reading-cta-kicker" data-reading-cta-kicker>{% if first_chapter.preview %}Read a chapter preview{% else %}Start the story{% endif %}</p>
                             <p class="continue-reading-detail">{% include chapter-label.html chapter=first_chapter %}{% unless first_chapter.chapter_number == 0 %} · {{ first_chapter.title }}{% endunless %}</p>
                         </div>
                         <a href="{{ first_chapter.url | relative_url }}" class="button start-reading-button" data-start-url="{{ first_chapter.url | relative_url }}" data-short-start-url="{{ first_chapter.url | replace: '/chapters/', '/sections/' | append: '1/' | relative_url }}">
-                            <span class="start-reading-label">Start Reading</span>
+                            <span class="start-reading-label">{% if first_chapter.preview %}Read Preview{% else %}Start Reading{% endif %}</span>
                             <span class="button-arrow" aria-hidden="true">→</span>
                         </a>
                     </div>

@@ -1,6 +1,6 @@
 # First Snow — Quick Git Cheat Sheet
 
-This guide applies after chapter content has been imported. The current shell has no editable chapter folders yet. Confirm the source-of-truth workflow in README.md before editing prose.
+Edit the private full English Markdown, then import and rebuild before reviewing a commit. The HTML in EDIT_CHAPTERS_HERE and the generated collections is derived output. See README-HYBRID.md for import options.
 
 ## Normal workflow
 
@@ -12,10 +12,10 @@ cd "/path/to/first-snow"
 
 ### 2. Make your edits
 
-Edit the files inside:
+Edit your private full English Markdown, then import the changed chapter:
 
-```text
-EDIT_CHAPTERS_HERE/
+```bash
+python3 import_first_snow.py "/path/to/First-Snow-Full-English.md" --chapters 3
 ```
 
 **Do not manually edit `_chapters` or `_sections`.** Those are generated for you.

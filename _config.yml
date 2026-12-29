@@ -18,6 +18,8 @@ exclude:
 - CONTENT-MAPPING.md
 - First-Snow-Section-Mapping.csv
 - build_hybrid.py
+- import_first_snow.py
+- tests
 - Gemfile
 - Gemfile.lock
 - vendor

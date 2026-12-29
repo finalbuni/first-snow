@@ -19,6 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/novel-content.css' | relative_url }}">
 </head>
 
 <body class="chapter-body" data-page-type="chapter" data-chapter-number="{{ page.chapter_number }}" data-chapter-title="{{ page.title | escape }}">
@@ -64,6 +65,7 @@
     {% unless page.chapter_number == 0 %}<p class="chapter-number">Chapter {{ page.chapter_number }}</p>{% endunless %}
 
     <h1>{{ page.title }}</h1>
+    {% if page.preview %}<p class="chapter-preview-notice">Chapter preview · Earlier chapters are being prepared.</p>{% endif %}
 
     {% if page.korean_title %}
         <p class="chapter-korean-title">{{ page.korean_title }}</p>

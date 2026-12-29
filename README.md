@@ -1,4 +1,4 @@
-# First Snow website shell
+# First Snow
 
 A Jekyll reading site for First Snow (첫눈) by 보이시즌, with an English edition by finalbuni.
 
@@ -8,7 +8,9 @@ Website: https://finalbuni.github.io/first-snow/
 
 - The existing design, responsive navigation, themes, reading settings, saved progress, search, and full/short reading modes.
 - First Snow branding, author and publisher credits from the supplied source, a draft one-sentence introduction, two-volume chapter catalog, and a dedicated prologue.
-- Home, About, Updates, and Disclaimer pages. All nine reading units are pending; novel text is not included.
+- The prologue and chapters 1–8 across two volumes, with full chapters and 21 shorter sections.
+- Home, About, Updates, and Disclaimer pages.
+- Rounded Kakao yellow outgoing messages, incoming bubbles, notification previews, draft-message fields, gray flashback text, and a subtle memo style.
 - Independent `first-snow-*` browser storage keys. Optional analytics fields are blank. Novel-specific feedback embeds, surveys, store/review links, and old update history have been removed.
 
 ## Preview and publication
@@ -17,8 +19,8 @@ With Ruby and Bundler installed, run `bundle install`, then `PAGES_REPO_NWO=fina
 
 To publish, select Settings → Pages → Deploy from a branch → main → / (root).
 
-## Content stage
+## Editing chapters
 
-No novel text has been imported yet. The planned structure is a prologue and eight chapters across two volumes, with 21 sections following the source scene breaks. Keep the full Korean and English Markdown masters outside the public repository. When implementing the importer, designate one editable source of truth so Markdown and HTML do not drift apart.
+Keep the full English Markdown as the editable master, outside this public repository. Run `import_first_snow.py` followed by `build_hybrid.py` to regenerate the reading pages. The importer validates chapter structure and compares the generated text back to the English master before writing. See README-HYBRID.md for commands. Keep the Korean full file as a private reference.
 
 The project retains the original site’s fonts, general star favicon, and personal contact/support links. A First Snow cover/share image, synopsis wording, optional analytics IDs, and a dedicated feedback form can be supplied later.

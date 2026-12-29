@@ -1,13 +1,46 @@
-# First Snow chapter generation
+# First Snow: Markdown to reading pages
 
-This delivery is the website shell. No novel text has been imported.
+The full English Markdown is the editable master. Keep it and the Korean reference outside the public repository. The chapter catalog is `_data/novel.json`.
 
-The chapter catalog in `_data/novel.yml` records the prologue (number 0) and chapters 1–8 in two volumes. Pending entries appear as “Coming soon” and have no reading links.
+## Check an import
 
-The content import will map the full English Markdown into `EDIT_CHAPTERS_HERE/chapter_00/` through `chapter_08/`. Each folder will contain `front_matter.yml` and one HTML file per existing scene section. Keep the full Korean file as a private reference; it is not a published collection.
+```bash
+python3 import_first_snow.py "/path/to/First-Snow-Full-English.md" --all --check
+```
 
-After the import, `python3 build_hybrid.py` builds full chapters in `_chapters/` and short-section pages in `_sections/`. Run this before committing content; GitHub Pages does not run Python. The script handles an empty shell and chapter 0, and discovers the imported chapter count.
+This validates chapter titles, section boundaries, markup, and message structure. It reads the generated HTML back and compares each prose/message unit with the English master before writing. Sender labels become message metadata; unread markers move beside bubbles. No prose is rewritten. This is a conversion check against the English master, not a Korean translation audit.
 
-Example URLs: `/first-snow/chapters/chapter-00/` and `/first-snow/sections/chapter-00/1/`.
+## Import and build
 
-The private content-mapping report records the verified source boundaries and remaining import decisions; it is kept outside the public repository.
+```bash
+python3 import_first_snow.py "/path/to/First-Snow-Full-English.md" --all
+python3 build_hybrid.py
+```
+
+For a smaller edit, use `--chapters 3` or `--chapters 3 4` instead of `--all`. Chapters not selected are left alone. Optional `--preview` adds a preview notice and omits imported chapters from the sitemap; normal imports do not use that flag.
+
+The importer produces `EDIT_CHAPTERS_HERE/chapter_XX/front_matter.yml` and numbered `section_YY.html` files. These are derived from the Markdown master. Do not edit prose in them: reimporting replaces them.
+
+The builder creates `_chapters/` and `_sections/`. Commit the importer output and generated collections together. GitHub Pages runs Jekyll, so run both Python steps before pushing content changes.
+
+## Reading components
+
+- `→[sender]` and `→{message}`: incoming chat bubbles.
+- `←{message}`: outgoing Kakao yellow bubbles.
+- `↓[sender]` and `↓{message}`: notification previews outside the chat.
+- `[...]{message}`: an unsent draft in a neutral input field.
+- Group-chat terminal counts: unread markers beside bubbles.
+- `<gray-text>` and `<em>`: softer flashback text and source emphasis.
+- `<memo>`: a note with the approved subtle blue-gray surface.
+- `✻ ✻ ✻`: a section boundary; a single `✻` appears in the full chapter.
+
+Components use `assets/css/novel-content.css`; text size follows the reader setting. Messages, draft fields, and notification stacks are capped at 600px and aligned to the left of the reading column on desktop. No timestamps are added.
+
+## Check and preview
+
+```bash
+python3 -m unittest discover -s tests
+PAGES_REPO_NWO=finalbuni/first-snow bundle exec jekyll serve
+```
+
+The importer and tests use Python's standard library. Local site preview uses the existing Ruby/Bundler setup. Structural comparison notes and full source masters remain private.
