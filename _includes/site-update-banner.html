@@ -1,0 +1,41 @@
+<div class="reader-survey" id="site-update-banner" hidden>
+    <div class="reader-survey__inner">
+        <div class="reader-survey__message">
+            <span class="reader-survey__text">You can now switch between <strong>full chapters and shorter sections</strong>. :)</span>
+        </div>
+        <a class="reader-survey__button" href="{{ '/updates/' | relative_url }}">See how it works →</a>
+    </div>
+    <button class="reader-survey__close" id="site-update-banner-close" type="button" aria-label="Dismiss update announcement">×</button>
+</div>
+<script>
+(() => {
+    const enabled = false;
+
+    const banner = document.getElementById('site-update-banner');
+    const close = document.getElementById('site-update-banner-close');
+
+    if (!enabled || !banner || !close) return;
+
+    const key = 'firstSnowReadingFormatAnnouncementSeptember2026Dismissed';
+
+    try {
+        if (localStorage.getItem(key) !== 'yes') banner.hidden = false;
+    } catch (_) {
+        banner.hidden = false;
+    }
+
+    close.addEventListener('click', () => {
+        banner.hidden = true;
+        window.dispatchEvent(new Event('resize'));
+
+        if (document.body.dataset.pageType === 'chapter' && window.scrollY <= 2) {
+            document.body.classList.add('reader-controls-visible');
+        }
+
+        try {
+            localStorage.setItem(key, 'yes');
+        } catch (_) {}
+    });
+})();
+</script>
+

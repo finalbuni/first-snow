@@ -1,0 +1,33 @@
+title: First Snow
+url: https://finalbuni.github.io
+baseurl: /first-snow
+plugins:
+- jekyll-sitemap
+collections:
+  sections:
+    output: true
+    permalink: /sections/:name/
+  chapters:
+    output: true
+    permalink: /chapters/:name/
+exclude:
+- EDIT_CHAPTERS_HERE
+- README-HYBRID.md
+- first-snow-git-cheat-sheet.md
+- README.md
+- CONTENT-MAPPING.md
+- First-Snow-Section-Mapping.csv
+- build_hybrid.py
+- Gemfile
+- Gemfile.lock
+- vendor
+defaults:
+- scope:
+    path: ''
+    type: sections
+  values:
+    sitemap: false
+description: First Snow (첫눈) by 보이시즌 · English edition by finalbuni
+analytics:
+  google_id: ''
+  clarity_id: ''

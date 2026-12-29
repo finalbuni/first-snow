@@ -1,0 +1,162 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8f8">
+    <title>First Snow</title>
+    {% include favicon.html %}
+    {% include social-meta.html %}
+    {% include consent-init.html %}
+    {% include google-analytics.html %}
+    {% include microsoft-clarity.html %}
+    {% include theme-init.html %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body data-page-type="home">
+    <!--
+   (\_/)
+   ( •_•)
+   / >🥕
+
+   looking respectfully, i hope.
+
+   ♡ finalbuni
+-->
+    {% include site-update-banner.html %}
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="{{ '/' | relative_url }}" class="site-logo">First Snow</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+                <a href="#chapters">Chapters</a>
+                <a href="{{ '/about/' | relative_url }}">About</a>
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance">
+                    <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+                </button>
+            </nav>
+            <div class="nonchapter-mobile-actions">
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+                <button class="mobile-reader-menu-trigger nonchapter-menu-trigger" type="button" aria-controls="mobile-reader-menu" aria-expanded="false" aria-label="Open site menu">
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        {% assign sorted_chapters = site.chapters | sort: "chapter_number" %}
+        {% assign first_chapter = sorted_chapters | first %}
+
+        <section class="hero novel-intro">
+            <div class="container hero-content">
+                <p class="eyebrow">A Korean BL novel</p>
+                <h1>First Snow</h1>
+
+                <div class="novel-credit" aria-label="Novel credits">
+                    <p class="novel-author-credit">Written by <strong>{{ site.data.novel.author }}</strong></p>
+                    <p class="novel-edition-credit">English edition by <strong>finalbuni</strong></p>
+                </div>
+
+                <p class="hero-description synopsis">
+                    An unexpected reunion brings bank employee Do Hyunwoo and university volleyball player Han Heegeon into each other’s lives.
+                </p>
+
+                <div class="tags-block">
+                    <p class="tags-title">Tags</p>
+                    <div class="novel-tags" aria-label="Novel tags">
+                        <span>#BoysLove</span>
+                        <span>#Romance</span>
+                        <span>#Drama</span>
+                        <span>#Contemporary</span>
+                        <span>#KoreanNovel</span>
+                    </div>
+                </div>
+
+                <div class="reading-cta-separator" aria-hidden="true"></div>
+
+                {% if first_chapter %}
+                    <div class="reading-cta" data-reading-cta>
+                        <div class="reading-cta-copy">
+                            <p class="reading-cta-kicker" data-reading-cta-kicker>Start the story</p>
+                            <p class="continue-reading-detail">{% include chapter-label.html chapter=first_chapter %}{% unless first_chapter.chapter_number == 0 %} · {{ first_chapter.title }}{% endunless %}</p>
+                        </div>
+                        <a href="{{ first_chapter.url | relative_url }}" class="button start-reading-button" data-start-url="{{ first_chapter.url | relative_url }}" data-short-start-url="{{ first_chapter.url | replace: '/chapters/', '/sections/' | append: '1/' | relative_url }}">
+                            <span class="start-reading-label">Start Reading</span>
+                            <span class="button-arrow" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                {% else %}
+                    <p class="continue-reading-detail">The reading site is being prepared.</p>
+                    <a href="#chapters" class="button">View chapter list</a>
+                {% endif %}
+            </div>
+        </section>
+
+        <section id="chapters" class="content-section chapters-section">
+            <div class="container">
+                <div class="section-heading section-heading-row compact-heading">
+                    <div>
+                        <h2>All Chapters</h2>
+                    </div>
+                    <p class="section-description">Prologue + 8 chapters · 2 volumes</p>
+                </div>
+
+                {% assign volume_names = site.data.novel.volumes %}
+                <div class="chapter-scroll-shell" tabindex="0" aria-label="First Snow chapter directory">
+                    <div class="volume-directory compact-directory">
+                        {% for volume_name in volume_names %}
+                            {% assign volume_chapters = site.data.novel.chapters | where: "volume", volume_name %}
+                            {% if volume_chapters.size > 0 %}
+                                <section class="volume-group">
+                                    <div class="volume-group-heading">
+                                        <h3 class="volume-title">{{ volume_name }}</h3>
+                                    </div>
+                                    <div class="chapter-list">
+    {% for entry in volume_chapters %}
+        {% assign chapter = site.chapters | where: "chapter_number", entry.number | first %}
+        {% if chapter %}
+        <a href="{{ chapter.url | relative_url }}" class="chapter-list-item" data-full-url="{{ chapter.url | relative_url }}" data-short-url="{{ chapter.url | replace: '/chapters/', '/sections/' | append: '1/' | relative_url }}">
+            <div class="chapter-list-copy">
+                <span class="chapter-number">{% include chapter-label.html chapter=chapter %}</span>
+                {% unless chapter.chapter_number == 0 %}<span class="chapter-title">{{ chapter.title }}</span>{% endunless %}
+                <span class="chapter-reading-time-list">{% include reading-time.html content=chapter.content %}</span>
+            </div>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+        </a>
+        {% else %}
+        <div class="chapter-list-item chapter-list-item--pending">
+            <div class="chapter-list-copy">
+                <span class="chapter-number">{% if entry.number == 0 %}Prologue{% else %}Chapter {{ entry.number }}{% endif %}</span>
+                {% unless entry.number == 0 %}<span class="chapter-title">{{ entry.title }}</span>{% endunless %}
+                <span class="chapter-reading-time-list">Coming soon</span>
+            </div>
+        </div>
+        {% endif %}
+    {% endfor %}
+</div>
+                                </section>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    {% include site-footer.html %}
+
+    {% include simple-mobile-menu.html %}
+
+    <script src="{{ '/assets/js/format-preference.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/reading.js' | relative_url }}"></script>
+    {% include cookie-consent.html %}
+</body>
+</html>
+

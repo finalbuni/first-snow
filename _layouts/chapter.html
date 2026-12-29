@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8f8">
+
+    <title>{{ page.title }} — First Snow</title>
+    {% include favicon.html %}
+    {% include social-meta.html %}
+    {% include consent-init.html %}
+    {% include google-analytics.html %}
+    {% include microsoft-clarity.html %}
+    {% include theme-init.html %}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body class="chapter-body" data-page-type="chapter" data-chapter-number="{{ page.chapter_number }}" data-chapter-title="{{ page.title | escape }}">
+    
+    {% include site-update-banner.html %}
+
+    <div class="reading-progress" aria-hidden="true">
+        <div class="reading-progress-bar"></div>
+    </div>
+
+    <header class="site-header chapter-site-header">
+        <div class="container header-inner">
+            <a href="{{ '/' | relative_url }}" class="site-logo">First Snow</a>
+
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+
+                <button class="site-nav-button chapter-drawer-trigger" type="button" aria-controls="chapter-drawer" aria-expanded="false">
+                    Chapters
+                </button>
+                <a href="{{ '/about/' | relative_url }}">About</a>
+                <button class="site-nav-button reader-settings-trigger reader-settings-nav-button" type="button" aria-controls="reader-settings" aria-label="Open reading settings" aria-expanded="false">
+                    <span class="reader-settings-nav-icon" aria-hidden="true">⚙</span>
+                    <span>Reading Settings</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-reader-controls" aria-label="Reader controls">
+        <div class="mobile-reader-nav-inner">
+            <a href="{{ '/' | relative_url }}" class="mobile-home-control">First Snow</a>
+            <button class="mobile-reader-menu-trigger" type="button" aria-controls="mobile-reader-menu" aria-expanded="false" aria-label="Open reading menu">
+                <span aria-hidden="true">☰</span>
+            </button>
+        </div>
+    </div>
+
+<main class="chapter-page">
+    <article class="chapter">
+        <header class="chapter-header">
+    <p class="chapter-volume">{{ page.volume }}</p>
+    {% unless page.chapter_number == 0 %}<p class="chapter-number">Chapter {{ page.chapter_number }}</p>{% endunless %}
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.korean_title %}
+        <p class="chapter-korean-title">{{ page.korean_title }}</p>
+    {% endif %}
+</header>
+
+{% assign hybrid_num = page.chapter_number | plus: 0 %}
+{% if hybrid_num < 10 %}{% assign hybrid_slug = hybrid_num | prepend: '0' | prepend: 'chapter-' %}{% else %}{% assign hybrid_slug = hybrid_num | prepend: 'chapter-' %}{% endif %}
+{% assign hybrid_full_path = hybrid_slug | prepend: '/chapters/' | append: '/' %}
+{% assign hybrid_short_path = hybrid_slug | prepend: '/sections/' | append: '/' %}
+{% assign hybrid_next_num = hybrid_num | plus: 1 %}
+{% if hybrid_next_num < 10 %}{% assign hybrid_next_slug = hybrid_next_num | prepend: '0' | prepend: 'chapter-' %}{% else %}{% assign hybrid_next_slug = hybrid_next_num | prepend: 'chapter-' %}{% endif %}
+{% assign hybrid_next_chapter_path = hybrid_next_slug | prepend: '/chapters/' | append: '/' %}
+{% assign hybrid_next_chapter = site.chapters | where: 'chapter_number', hybrid_next_num | first %}
+{% assign hybrid_previous_num = hybrid_num | minus: 1 %}
+{% assign hybrid_previous_chapter = site.chapters | where: 'chapter_number', hybrid_previous_num | first %}
+{% if page.chapter_number %}
+<div class="hybrid-meta">
+  <p class="chapter-reading-time">{% include reading-time.html content=content %}</p>
+  <label class="hybrid-format-label" for="hybrid-format">Read in
+    <select id="hybrid-format" aria-label="Reading format" data-full-url="{{ hybrid_full_path | relative_url }}" data-short-base="{{ hybrid_short_path | relative_url }}" data-current-section="{% if page.hybrid_short %}{{ page.section_number }}{% endif %}">
+      <option value="full" {% unless page.hybrid_short %}selected{% endunless %}>Full chapter</option>
+      <option value="short" {% if page.hybrid_short %}selected{% endif %}>Short sections</option>
+    </select>
+  </label>
+</div>
+{% if page.hybrid_short %}<p class="hybrid-section-label">Section {{ page.section_number }} of {{ page.section_count }}</p>{% endif %}
+{% else %}
+<p class="chapter-reading-time">{% include reading-time.html content=content %}</p>
+{% endif %}
+
+<div class="chapter-content">
+    {{ content }}
+</div>
+        </article>
+
+        {% if page.hybrid_short %}
+        <nav class="chapter-navigation" aria-label="Section navigation">
+            {% assign previous_section = page.section_number | minus: 1 %}
+            {% assign next_section = page.section_number | plus: 1 %}
+            {% if previous_section > 0 %}<a class="chapter-nav-link chapter-nav-previous" href="{{ hybrid_short_path | append: previous_section | append: '/' | relative_url }}">← Previous section</a>{% elsif hybrid_previous_chapter %}
+            {% assign hybrid_previous_num = hybrid_num | minus: 1 %}
+            {% assign hybrid_previous_chapter = site.chapters | where: 'chapter_number', hybrid_previous_num | first %}
+            {% assign hybrid_previous_sections = site.sections | where: 'chapter_number', hybrid_previous_num %}
+            {% assign hybrid_previous_count = hybrid_previous_sections.size %}
+            {% if hybrid_previous_num < 10 %}{% assign hybrid_previous_slug = hybrid_previous_num | prepend: '0' | prepend: 'chapter-' %}{% else %}{% assign hybrid_previous_slug = hybrid_previous_num | prepend: 'chapter-' %}{% endif %}
+            <a class="chapter-nav-link chapter-nav-previous" href="{{ hybrid_previous_slug | prepend: '/sections/' | append: '/' | append: hybrid_previous_count | append: '/' | relative_url }}">← Previous chapter</a>{% else %}<span class="chapter-nav-placeholder"></span>{% endif %}
+            <button class="chapter-index chapter-drawer-trigger" type="button" aria-controls="chapter-drawer" aria-expanded="false">Chapters</button>
+            {% if next_section <= page.section_count %}<a class="chapter-nav-link chapter-nav-next" href="{{ hybrid_short_path | append: next_section | append: '/' | relative_url }}">Next section →</a>{% elsif hybrid_next_chapter %}<a class="chapter-nav-link chapter-nav-next" href="{{ hybrid_next_slug | prepend: "/sections/" | append: "/1/" | relative_url }}">Next chapter →</a>{% else %}<span class="chapter-nav-placeholder"></span>{% endif %}
+        </nav>
+        {% else %}
+        <nav class="chapter-navigation" aria-label="Chapter navigation">
+            {% assign current_chapter = page.chapter_number | plus: 0 %}
+            {% assign previous_number = current_chapter | minus: 1 %}
+            {% assign next_number = current_chapter | plus: 1 %}
+            {% assign previous_chapter = nil %}
+            {% assign next_chapter = nil %}
+
+            {% for chapter in site.chapters %}
+                {% assign chapter_number = chapter.chapter_number | plus: 0 %}
+                {% if chapter_number == previous_number %}
+                    {% assign previous_chapter = chapter %}
+                {% endif %}
+                {% if chapter_number == next_number %}
+                    {% assign next_chapter = chapter %}
+                {% endif %}
+            {% endfor %}
+
+            {% if previous_chapter %}
+                <a href="{{ previous_chapter.url | relative_url }}" class="chapter-nav-link chapter-nav-previous" aria-label="Previous chapter: {{ previous_chapter.title | escape }}">
+                    <span aria-hidden="true">←</span> Previous
+                </a>
+            {% else %}
+                <span class="chapter-nav-placeholder"></span>
+            {% endif %}
+
+            <button class="chapter-index chapter-drawer-trigger" type="button" aria-controls="chapter-drawer" aria-expanded="false">
+                Chapters
+            </button>
+
+            {% if next_chapter %}
+                <a href="{{ next_chapter.url | relative_url }}" class="chapter-nav-link chapter-nav-next" aria-label="Next chapter: {{ next_chapter.title | escape }}">
+                    Next <span aria-hidden="true">→</span>
+                </a>
+            {% else %}
+                <span class="chapter-nav-placeholder"></span>
+            {% endif %}
+        </nav>
+        {% endif %}
+    </main>
+
+    {% include site-footer.html %}
+
+    <aside class="resume-reading" hidden aria-live="polite">
+        <div>
+            <span class="resume-reading-label">Welcome back</span>
+            <strong class="resume-reading-text">Continue where you left off?</strong>
+        </div>
+        <div class="resume-reading-actions">
+            <button type="button" class="resume-reading-button" data-resume-reading>Resume</button>
+            <button type="button" class="resume-reading-dismiss" data-dismiss-resume aria-label="Dismiss resume prompt">×</button>
+        </div>
+    </aside>
+
+
+    <a href="#" class="scroll-top-button" aria-label="Back to top" title="Back to top">↑</a>
+
+    {% include mobile-reader-menu.html %}
+    {% include chapter-drawer.html %}
+    {% include chapter-search.html %}
+    {% include reader-settings.html %}
+
+<script src="{{ '/assets/js/reading.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/format-preference.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/hybrid.js' | relative_url }}" defer></script>
+    {% include cookie-consent.html %}
+</body>
+
+</html>
+

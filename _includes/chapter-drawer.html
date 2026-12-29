@@ -1,0 +1,55 @@
+<div class="drawer-backdrop" data-drawer-close hidden></div>
+
+<aside class="chapter-drawer" id="chapter-drawer" aria-label="Chapter navigation" aria-hidden="true">
+    <div class="chapter-drawer-handle" aria-hidden="true" data-sheet-drag-handle></div>
+
+    <div class="chapter-drawer-header">
+        <div>
+            <p class="reader-sheet-kicker">First Snow</p>
+            <h2>Chapters</h2>
+        </div>
+
+        <button class="icon-button" type="button" aria-label="Close chapter list" data-drawer-close>×</button>
+    </div>
+
+    <div class="chapter-drawer-current">
+        <span>Currently reading</span>
+        <strong>{% include chapter-label.html chapter=page %}{% unless page.chapter_number == 0 %} · {{ page.title }}{% endunless %}</strong>
+    </div>
+
+    <nav class="chapter-drawer-list" aria-label="Novel chapters">
+        {% assign drawer_volume_names = site.data.novel.volumes %}
+        {% assign current_number = page.chapter_number | plus: 0 %}
+
+        {% for volume_name in drawer_volume_names %}
+            {% assign drawer_chapters = site.chapters | where: "volume", volume_name | sort: "chapter_number" %}
+
+            {% if drawer_chapters.size > 0 %}
+                <section class="drawer-volume">
+                    <h3>
+                        {{ volume_name }}
+                    </h3>
+
+                    {% for chapter in drawer_chapters %}
+                        {% assign drawer_number = chapter.chapter_number | plus: 0 %}
+                        {% assign first_section = nil %}
+
+                        {% for section in site.sections %}
+                            {% assign section_chapter_number = section.chapter_number | plus: 0 %}
+                            {% assign section_number = section.section_number | plus: 0 %}
+                            {% if section_chapter_number == drawer_number and section_number == 1 %}
+                                {% assign first_section = section %}
+                                {% break %}
+                            {% endif %}
+                        {% endfor %}
+
+                        <a href="{{ chapter.url | relative_url }}"{% if first_section %} data-short-url="{{ first_section.url | relative_url }}"{% endif %} class="drawer-chapter-link{% if drawer_number == current_number %} is-current{% endif %}" {% if drawer_number == current_number %}aria-current="page"{% endif %}>
+                            <span class="drawer-chapter-number">{% if chapter.chapter_number == 0 %}P{% else %}{{ chapter.chapter_number }}{% endif %}</span>
+                            <span class="drawer-chapter-title">{{ chapter.title }}</span>
+                        </a>
+                    {% endfor %}
+                </section>
+            {% endif %}
+        {% endfor %}
+    </nav>
+</aside>

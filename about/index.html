@@ -1,0 +1,69 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8f8">
+    <title>About — First Snow</title>
+    {% include favicon.html %}
+    {% include social-meta.html %}
+    {% include consent-init.html %}
+    {% include google-analytics.html %}
+    {% include microsoft-clarity.html %}
+    {% include theme-init.html %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body data-page-type="about">
+    {% include site-update-banner.html %}
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="{{ '/' | relative_url }}" class="site-logo">First Snow</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+                <a href="{{ '/#chapters' | relative_url }}">Chapters</a>
+                <a href="{{ '/about/' | relative_url }}">About</a>
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+            </nav>
+            <div class="nonchapter-mobile-actions">
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+                <button class="mobile-reader-menu-trigger nonchapter-menu-trigger" type="button" aria-controls="mobile-reader-menu" aria-expanded="false" aria-label="Open site menu"><span aria-hidden="true">☰</span></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="simple-page-main about-page-main">
+        <div class="container about-page-stack">
+            <div class="about-letter">
+                <header class="simple-page-header about-page-header">
+                    <h1>Hello you ♡</h1>
+                </header>
+
+                <div class="simple-page-content about-page-content">
+                    <p>I’m Demi :)</p>
+
+                    <p>This is my fan-made English edition of <em>First Snow (첫눈)</em> by 보이시즌, originally published by 웨일노블.</p>
+
+                    <p>I work from the original Korean with AI assistance to prepare the English, then compare and edit it for clarity, consistency, names, and honorifics. I’m not a fluent Korean-to-English translator, and this is an unofficial fan project.</p>
+
+                    <p>I’m building a comfortable place to read the story, with the same reading tools I use on my other novel site. If you spot something that needs attention, you can <a href="mailto:honeebuni@yahoo.com?subject=First%20Snow">send me a note</a>. ♡</p>
+
+                    <p>Thank you for being here. ♡</p>
+
+                    <p>— finalbuni</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    {% include site-footer.html %}
+    {% include simple-mobile-menu.html %}
+    <script src="{{ '/assets/js/reading.js' | relative_url }}"></script>
+    {% include cookie-consent.html %}
+</body>
+</html>

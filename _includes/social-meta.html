@@ -1,0 +1,15 @@
+{% if page.layout == "chapter" %}
+    {% capture social_title %}{% include chapter-label.html chapter=page %}{% unless page.chapter_number == 0 %}: {{ page.title }}{% endunless %} — {{ site.title }}{% endcapture %}
+    {% capture social_description %}{{ page.volume }} · English edition by finalbuni{% endcapture %}
+{% else %}
+    {% capture social_title %}{% if page.url == "/about/" %}About — {% elsif page.url == "/disclaimer/" %}Disclaimer — {% elsif page.url == "/updates/" %}Updates — {% endif %}{{ site.title }}{% endcapture %}
+    {% assign social_description = site.description %}
+{% endif %}
+<meta name="description" content="{{ social_description | strip | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ social_title | strip | escape }}">
+<meta property="og:description" content="{{ social_description | strip | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if site.social_image %}<meta property="og:image" content="{{ site.social_image | absolute_url }}">{% endif %}

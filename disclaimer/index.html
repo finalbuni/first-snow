@@ -1,0 +1,78 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8f8">
+    <title>Disclaimer — First Snow</title>
+    {% include favicon.html %}
+    {% include social-meta.html %}
+    {% include consent-init.html %}
+    {% include google-analytics.html %}
+    {% include microsoft-clarity.html %}
+    {% include theme-init.html %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body data-page-type="disclaimer">
+        {% include site-update-banner.html %}
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="{{ '/' | relative_url }}" class="site-logo">First Snow</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+                <a href="{{ '/#chapters' | relative_url }}">Chapters</a>
+                <a href="{{ '/about/' | relative_url }}">About</a>
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+            </nav>
+            <div class="nonchapter-mobile-actions">
+                <button class="site-nav-icon theme-toggle" type="button" aria-label="Switch appearance"><span class="theme-toggle-icon" aria-hidden="true">☾</span></button>
+                <button class="mobile-reader-menu-trigger nonchapter-menu-trigger" type="button" aria-controls="mobile-reader-menu" aria-expanded="false" aria-label="Open site menu">
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="simple-page-main">
+        <div class="container">
+            <header class="simple-page-header">
+                <p class="eyebrow">Disclaimer</p>
+                <h1>Hello you ♡</h1>
+            </header>
+            <div class="simple-page-content">
+                <p>This website is an unofficial, noncommercial fan project. It is not affiliated with, endorsed by, or authorized by the author, publisher, or other rights holders of <em>First Snow</em>.</p>
+                <p>The original novel and all underlying characters, story, and associated intellectual property belong to their respective rights holders. This site contains a fan-created English edition prepared and shared for readers without charge.</p>
+                <p>No payment is required to access any chapter. Any optional support is a voluntary tip for the time spent editing, proofreading, developing, and maintaining the website. It does not purchase access to the novel or any rights in the underlying work.</p>
+                <p>If a rights holder requests removal of the material, I will respond promptly. If an official English edition becomes available, readers are encouraged to purchase it and support the official release.</p>
+                <h2>Mature Content</h2>
+                <p><em>First Snow</em> is intended for adult readers (18+) and may contain mature themes and sexually explicit content.</p>
+                
+                <h2 id="analytics-privacy">Analytics & Privacy</h2>
+{% if site.analytics.google_id != "" or site.analytics.clarity_id != "" %}
+                <p>This site uses Google Analytics and Microsoft Clarity to help me understand how readers find and use the site. This may include information such as pages visited, general device and browser information, clicks, scrolling, and interactions with the site's interface.</p>
+                <p>Microsoft Clarity may also create session replays and heatmaps from interactions with the site. These tools help me understand how the reading experience is working and where it can be improved. </p>
+                <p>Optional analytics cookies are disabled unless you choose to accept them. You can decline them and continue using the site normally.</p>
+                <p><button type="button" class="analytics-preferences-button" id="analytics-preferences-button">Change analytics preferences</button></p>
+{% else %}
+                <p>No analytics service is currently configured. Reading preferences and saved progress stay in your browser’s local storage.</p>
+{% endif %}
+                
+            </div>
+        </div>
+    </main>
+
+    {% include site-footer.html %}
+
+    {% include simple-mobile-menu.html %}
+
+    <script src="{{ '/assets/js/reading.js' | relative_url }}"></script>
+    {% include cookie-consent.html %}
+</body>
+</html>
+
